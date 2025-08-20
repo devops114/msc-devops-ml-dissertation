@@ -1,0 +1,17 @@
+
+# Data files (can be regenerated, don't need version control)
+data/
+*.npy
+*.npz
+
+# Python and OS files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+
+# Large files (except your model which is needed for proof)
+# *.h5  # COMMENTED OUT - we WANT to keep the model
+EOF
